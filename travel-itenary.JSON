@@ -1,9 +1,9 @@
 {
   "tripName": "Summer Europe Vacation",
   "traveler": {
-    "name": "Arthi Kishore",
+    "name": "Arthi",
     "contact": {
-      "email": "arthi.kishore@email.com",
+      "email": "arthi@gmail.com",
       "phone": "123-456-7890"
     }
   },
@@ -21,7 +21,68 @@
           "title": "Seine River Cruise",
           "time": "6:30 PM"
         }
-      ]
+      ],
+      "transportation": {
+        "mode": "Flight",
+        "cost": 700.00
+      }
+    },
+    {
+      "location": "Rome",
+      "arrivalDate": "2026-07-15",
+      "departureDate": "2026-07-19",
+      "activities": [
+        {
+          "title": "Explore the Colosseum",
+          "time": "9:00 AM"
+        },
+        {
+          "title": "Visit Vatican City",
+          "time": "2:30 PM"
+        }
+      ],
+      "transportation": {
+        "mode": "Train",
+        "cost": 120.00
+      }
+    },
+    {
+      "location": "Barcelona",
+      "arrivalDate": "2026-07-20",
+      "departureDate": "2026-07-24",
+      "activities": [
+        {
+          "title": "Visit Sagrada Familia",
+          "time": "11:00 AM"
+        },
+        {
+          "title": "Walk along La Rambla",
+          "time": "5:00 PM"
+        }
+      ],
+      "transportation": {
+        "mode": "Flight",
+        "cost": 250.00
+      }
+    },
+    {
+      "location": "Amsterdam",
+      "arrivalDate": "2026-07-25",
+      "departureDate": "2026-07-29",
+      "activities": [
+        {
+          "title": "Canal Boat Tour",
+          "time": "1:00 PM"
+        },
+        {
+          "title": "Visit Van Gogh Museum",
+          "time": "3:30 PM"
+        }
+      ],
+      "transportation": {
+        "mode": "Train",
+        "cost": 90.00
+      }
     }
   ]
 }
